@@ -95,9 +95,8 @@
 </table>
 
 <br>
-
+<!---
 <div style="font-size: 0.78em; opacity: 0.45; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 10px;">More work</div>
-
 <table border="0" cellspacing="0" cellpadding="0" style="width: 100%;">
   <tr>
     <td width="25%" valign="top" style="padding: 12px; border: 1px solid rgba(128,128,128,0.15); border-radius: 10px;">
@@ -126,9 +125,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <div align="center">
   <sub>
     <a href="https://github.com/tehaque">GitHub</a>
@@ -138,3 +135,4 @@
     <a href="mailto:norbertd02@gmail.com">Contact</a>
   </sub>
 </div>
+-->
